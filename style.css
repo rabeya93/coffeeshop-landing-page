@@ -40,11 +40,12 @@ body{
 
 /* navigation bar */
 
-.main{
-    height: 4rem;
-    padding: 0 20px;
-    background-color: #B3826C;
+.main {
+    background-color: #3b1f0e;
+    padding: 10px 20px;
+    position: relative;
 }
+
 .main ul{
     display: flex;
     justify-content: flex-end;
@@ -90,6 +91,16 @@ ul li button:hover{
     color: rgb(15, 140, 140);
     cursor: pointer;
     transform: scale(1.1);
+}
+
+/* toggle bar hidden in the desktop */
+
+.hamburger{
+    display: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    margin-left: auto;
+    color: white;
 }
 
 /* first page */
@@ -485,4 +496,67 @@ ul li a:hover {
 
 .coffee-chart{
     animation-delay: 1.4s;
+}
+
+
+/* media queries for mobile */
+@media (max-width: 768px) {
+    /* NAV */
+    .main ul {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-item {
+        display: none;
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+        border-top: 1px solid #5a3520;
+    }
+
+    .nav-item.open {
+        display: block !important;
+    }
+
+    /* hero */
+
+    .first-part {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .first-part .text h1 {
+        font-size: 24px;
+    }
+
+    /* second-part */
+    .second-part {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .Third-part{
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    /* coffee grid */
+    .coffee-chart {
+        grid-template-columns: repeat(2,1fr);
+        padding: 20px;
+    }
+
+    /* footer */
+
+    .foot-panel2 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
 }
